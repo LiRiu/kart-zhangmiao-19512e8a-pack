@@ -1,0 +1,68 @@
+{
+  "cesp_version": "1.0",
+  "name": "kart-zhangmiao-19512e8a-pack",
+  "display_name": "Sound pack of kart-zhangmiao-19512e8a",
+  "version": "1.0.0",
+  "categories": {
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/1.mp3",
+          "label": "尽在掌控之中"
+        },
+        {
+          "file": "sounds/9.mp3",
+          "label": "赢定了"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/6.mp3",
+          "label": "任务开始"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/7.mp3",
+          "label": "任务失败"
+        },
+        {
+          "file": "sounds/8.mp3",
+          "label": "这次免钱"
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/2.mp3",
+          "label": "开场白"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/4.mp3",
+          "label": "小金鱼"
+        },
+        {
+          "file": "sounds/5.mp3",
+          "label": "我有个idea"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/3.mp3",
+          "label": "空闲"
+        }
+      ]
+    }
+  }
+}
